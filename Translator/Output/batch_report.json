@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-06-29 05:56:53",
+  "input_dir": "E:\\Translator\\Input",
+  "output_dir": "E:\\Translator\\Output",
+  "translation": true,
+  "docx_generator": "pandoc",
+  "total": 1,
+  "success": 1,
+  "results": [
+    {
+      "success": true,
+      "pdf": "2",
+      "md": "E:\\Translator\\Output\\2\\2.md",
+      "docx": "E:\\Translator\\Output\\Paper_Translation-2.docx",
+      "time": 3618.2371385097504
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "1": {
+    "file": "fig_01.jpg",
+    "caption": "Fig. 1.  Location of the study area and meteorological stations, and methodology for flood risk assessment: (a) Geographic context, (b) analytical framework, (c) surface runoff input variables, (d) flood risk model input variables.",
+    "page": 3,
+    "type": "main"
+  },
+  "2": {
+    "file": "fig_02.jpg",
+    "caption": "Fig. 2.  Validation of observed and simulated monthly mean temperature (a–c) and precipitation (d–f) across three stations (2007–2014): (a) Chongqing, (b) Gaoping, (c) Luzhou (temperature); (d) Chongqing, (e) Gaoping, (f) Luzhou (precipitation). Precipitation at Chongqing Station; (e) Monthly Precipitation at Gaoping Station; (f) Monthly Precipitation at Luzhou Station.",
+    "page": 7,
+    "type": "main"
+  },
+  "3": {
+    "file": "fig_03.jpg",
+    "caption": "Fig. 3.  Validation of observed and simulated statistical characteristics ((1) Probability of Wet-day; (2) Average daily precipitation; (3) Standard deviation; (4) Maximum daily precipitation per month) of daily precipitation from 2007 to 2014 at three stations: (a) Chongqing Station; (b) Gaoping Station; (c) Luzhou Station.",
+    "page": 8,
+    "type": "main"
+  },
+  "5": {
+    "file": "fig_05.jpg",
+    "caption": "Fig. 5.  Prediction of simulated annual precipitation from 2015 to 2100 under four Shared Socio-economic Pathways (SSP1-2.6, SSP2-4.5, SSP3-7.0, and SSP5-8.5) at 3 stations: (a) Chongqing, (b) Gaoping, and (c) Luzhou Station.",
+    "page": 11,
+    "type": "main"
+  },
+  "6": {
+    "file": "fig_06.jpg",
+    "caption": "Figure  6 presents the predicted annual average temperature at three locations during the future period under SSP5-8.5 scenario. From the images, it can be observed that under the extreme shared socioeconomic pathway (SSP5-8.5), the annual mean temperatures in Chongqing and Gaoping exhibit a notably pronounced and consistent upward trend. In contrast, the projected data for the Luzhou station shows a more moderate trend compared to the other two sites. By the mid-century (2041–2070), the average temperatures at these three stations",
+    "page": 11,
+    "type": "main"
+  },
+  "7": {
+    "file": "fig_07.jpg",
+    "caption": "Fig. 7.  Prediction of annual surface runoff under SSP1-2.6 and SSP5-8.5 from 2015 to 2100 at three stations: (a) Chongqing Station; (b) Gaoping Station; (c) Luzhou Station.",
+    "page": 13,
+    "type": "main"
+  },
+  "8": {
+    "file": "fig_08.jpg",
+    "caption": "Fig. 8.  Projected decadal evolution of sever flood occurrence probability under climate change scenarios. (a) Near-term projection (2015–2040); (b) mid-century projection (2041–2070); (c) end-century projection (2071–2100). Scenario specifications: SSP1-2.6 (low radiative forcing), SSP2-4.5 (intermediate), SSP3-7.0 (high), SSP5-8.5 (very high).",
+    "page": 14,
+    "type": "main"
+  }
+}
